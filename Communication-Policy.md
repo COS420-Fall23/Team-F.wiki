@@ -7,3 +7,9 @@
 - If a question is asked in Discord it should be answered as quickly as possible, always within 24 hours. 
 
 - Communication should either tag individuals or no one for most messages. Tagging the whole team may sometimes be appropriate. 
+
+- Utilize threads for long discussion of complex issues. Anything that takes more than 6 messages to explain should be placed in a thread.
+
+- @everyone should be avoided except for circumstances that require everyones immediate attention.
+
+- If you are addressing someone specifically an @ mention would be appropriate.
