@@ -13,3 +13,5 @@
 - @everyone should be avoided except for circumstances that require everyones immediate attention.
 
 - If you are addressing someone specifically an @ mention would be appropriate.
+
+- NMD students should decide if the work assigned to them is appropriate and message the discord by 11:59p.m. Tuesday with their decision.
